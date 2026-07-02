@@ -1,0 +1,51 @@
+log_id,user_id,content_id,watch_date,watch_mins,completed,title,genre,content_type,release_year,avg_rating,duration_mins,watch_hours,watch_month,month_name,watch_year,completion_status
+1,U001,7,2024-01-04,124,1,Orbit Zero,Sci-Fi,Movie,2020,8.5,124,2.07,1,Jan 2024,2024,Completed
+2,U002,12,2024-01-06,52,1,The Red Curtain,Drama,Series,2020,9.1,52,0.87,1,Jan 2024,2024,Completed
+3,U003,1,2024-01-09,112,1,Dark Signal,Thriller,Movie,2021,8.2,112,1.87,1,Jan 2024,2024,Completed
+4,U004,15,2024-01-11,118,1,Gravity Line,Sci-Fi,Movie,2023,8.6,118,1.97,1,Jan 2024,2024,Completed
+5,U005,20,2024-01-14,127,1,The Quiet Storm,Drama,Movie,2022,8.8,127,2.12,1,Jan 2024,2024,Completed
+6,U001,12,2024-01-17,52,1,The Red Curtain,Drama,Series,2020,9.1,52,0.87,1,Jan 2024,2024,Completed
+7,U006,26,2024-01-19,58,1,The Silent Grid,Sci-Fi,Series,2020,8.9,58,0.97,1,Jan 2024,2024,Completed
+8,U007,3,2024-01-22,60,0,Neon Nights,Sci-Fi,Movie,2022,7.4,98,1.0,1,Jan 2024,2024,Dropped
+9,U008,2,2024-01-25,55,1,The Last Kingdom,Drama,Series,2020,8.7,55,0.92,1,Jan 2024,2024,Completed
+10,U009,11,2024-01-28,45,1,Echo Chamber,Sci-Fi,Series,2023,8.3,45,0.75,1,Jan 2024,2024,Completed
+11,U010,7,2024-02-02,124,1,Orbit Zero,Sci-Fi,Movie,2020,8.5,124,2.07,2,Feb 2024,2024,Completed
+12,U002,20,2024-02-05,127,1,The Quiet Storm,Drama,Movie,2022,8.8,127,2.12,2,Feb 2024,2024,Completed
+13,U003,26,2024-02-07,58,1,The Silent Grid,Sci-Fi,Series,2020,8.9,58,0.97,2,Feb 2024,2024,Completed
+14,U004,12,2024-02-10,52,1,The Red Curtain,Drama,Series,2020,9.1,52,0.87,2,Feb 2024,2024,Completed
+15,U005,15,2024-02-13,118,1,Gravity Line,Sci-Fi,Movie,2023,8.6,118,1.97,2,Feb 2024,2024,Completed
+16,U006,1,2024-02-16,80,0,Dark Signal,Thriller,Movie,2021,8.2,112,1.33,2,Feb 2024,2024,Dropped
+17,U007,22,2024-02-19,53,1,Shadowline,Thriller,Series,2023,8.4,53,0.88,2,Feb 2024,2024,Completed
+18,U008,29,2024-02-22,138,1,Last Signal,Drama,Movie,2023,8.5,138,2.3,2,Feb 2024,2024,Completed
+19,U009,5,2024-02-25,42,1,Wild Circuit,Action,Series,2023,8.1,42,0.7,2,Feb 2024,2024,Completed
+20,U010,16,2024-02-28,132,1,House of Wolves,Drama,Movie,2020,8.3,132,2.2,2,Feb 2024,2024,Completed
+21,U001,15,2024-03-03,118,1,Gravity Line,Sci-Fi,Movie,2023,8.6,118,1.97,3,Mar 2024,2024,Completed
+22,U002,7,2024-03-06,124,1,Orbit Zero,Sci-Fi,Movie,2020,8.5,124,2.07,3,Mar 2024,2024,Completed
+23,U003,12,2024-03-08,52,1,The Red Curtain,Drama,Series,2020,9.1,52,0.87,3,Mar 2024,2024,Completed
+24,U004,20,2024-03-11,127,1,The Quiet Storm,Drama,Movie,2022,8.8,127,2.12,3,Mar 2024,2024,Completed
+25,U005,26,2024-03-14,58,1,The Silent Grid,Sci-Fi,Series,2020,8.9,58,0.97,3,Mar 2024,2024,Completed
+26,U006,29,2024-03-17,138,1,Last Signal,Drama,Movie,2023,8.5,138,2.3,3,Mar 2024,2024,Completed
+27,U007,11,2024-03-20,45,1,Echo Chamber,Sci-Fi,Series,2023,8.3,45,0.75,3,Mar 2024,2024,Completed
+28,U008,18,2024-03-23,109,1,Mirror Syndrome,Thriller,Movie,2023,8.1,109,1.82,3,Mar 2024,2024,Completed
+29,U009,25,2024-03-26,115,1,Black Vector,Action,Movie,2023,8.2,115,1.92,3,Mar 2024,2024,Completed
+30,U010,4,2024-03-29,105,1,Broken Compass,Drama,Movie,2021,7.9,105,1.75,3,Mar 2024,2024,Completed
+31,U001,29,2024-04-02,138,1,Last Signal,Drama,Movie,2023,8.5,138,2.3,4,Apr 2024,2024,Completed
+32,U002,26,2024-04-05,58,1,The Silent Grid,Sci-Fi,Series,2020,8.9,58,0.97,4,Apr 2024,2024,Completed
+33,U003,20,2024-04-08,100,0,The Quiet Storm,Drama,Movie,2022,8.8,127,1.67,4,Apr 2024,2024,Dropped
+34,U004,7,2024-04-11,124,1,Orbit Zero,Sci-Fi,Movie,2020,8.5,124,2.07,4,Apr 2024,2024,Completed
+35,U005,12,2024-04-14,52,1,The Red Curtain,Drama,Series,2020,9.1,52,0.87,4,Apr 2024,2024,Completed
+36,U006,15,2024-04-17,118,1,Gravity Line,Sci-Fi,Movie,2023,8.6,118,1.97,4,Apr 2024,2024,Completed
+37,U007,10,2024-04-20,116,1,Cold Meridian,Thriller,Movie,2022,8.0,116,1.93,4,Apr 2024,2024,Completed
+38,U008,26,2024-04-23,58,1,The Silent Grid,Sci-Fi,Series,2020,8.9,58,0.97,4,Apr 2024,2024,Completed
+39,U009,22,2024-04-26,53,1,Shadowline,Thriller,Series,2023,8.4,53,0.88,4,Apr 2024,2024,Completed
+40,U010,29,2024-04-29,138,1,Last Signal,Drama,Movie,2023,8.5,138,2.3,4,Apr 2024,2024,Completed
+41,U001,26,2024-05-03,58,1,The Silent Grid,Sci-Fi,Series,2020,8.9,58,0.97,5,May 2024,2024,Completed
+42,U002,15,2024-05-06,118,1,Gravity Line,Sci-Fi,Movie,2023,8.6,118,1.97,5,May 2024,2024,Completed
+43,U003,7,2024-05-09,124,1,Orbit Zero,Sci-Fi,Movie,2020,8.5,124,2.07,5,May 2024,2024,Completed
+44,U004,29,2024-05-12,138,1,Last Signal,Drama,Movie,2023,8.5,138,2.3,5,May 2024,2024,Completed
+45,U005,20,2024-05-15,127,1,The Quiet Storm,Drama,Movie,2022,8.8,127,2.12,5,May 2024,2024,Completed
+46,U006,12,2024-05-18,52,1,The Red Curtain,Drama,Series,2020,9.1,52,0.87,5,May 2024,2024,Completed
+47,U007,25,2024-05-21,115,1,Black Vector,Action,Movie,2023,8.2,115,1.92,5,May 2024,2024,Completed
+48,U008,15,2024-05-24,118,1,Gravity Line,Sci-Fi,Movie,2023,8.6,118,1.97,5,May 2024,2024,Completed
+49,U009,7,2024-05-27,124,1,Orbit Zero,Sci-Fi,Movie,2020,8.5,124,2.07,5,May 2024,2024,Completed
+50,U010,11,2024-05-30,45,1,Echo Chamber,Sci-Fi,Series,2023,8.3,45,0.75,5,May 2024,2024,Completed
